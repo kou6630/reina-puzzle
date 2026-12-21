@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#f9c7ca">
+<title>レイナの花よりパズル｜みんなでマージ</title>
+<link rel="icon" href="./art/bloom.webp">
+  <script type="module" crossorigin src="./assets/index-qLPG44-U.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CBuDHcLQ.css">
+</head>
+<body>
+<div class="scenery"></div>
+<div id="petals" aria-hidden="true"></div>
+<main id="app">
+  <header>
+    <div class="wallet" aria-label="やる気ポイント"><img src="./art/maxstar.webp" alt="やる気ポイント"><b id="points">0</b></div>
+    <div class="wallet" aria-label="コイン"><img src="./art/coin.webp" alt="コイン"><b id="balance">200</b></div>
+    <button id="pause" class="circle" aria-label="メニュー"><i></i><i></i></button>
+  </header>
+  <div id="stage">
+    <section class="info">
+      <div class="hero">
+        <img id="reina" src="./art/smile.webp" alt="レイナ">
+        <button id="select" class="ribbon" aria-label="ステージ選択"><span>ステージ <b id="level">1</b> <i></i></span></button>
+      </div>
+      <div class="card">
+        <div class="moves"><div class="tag">のこり手数</div><b id="left">14</b></div>
+        <div class="order"><div class="tag">目標</div><div id="targets"></div></div>
+      </div>
+    </section>
+    <section class="board">
+      <div id="tray">
+        <canvas id="board" tabindex="0" aria-label="パズル盤。隣へスワイプ、または2つを順にタップ。矢印キーとEnterでも操作できます"></canvas>
+      </div>
+      <img class="flower a" src="./art/bloom.webp" alt="">
+      <img class="flower b" src="./art/bloom.webp" alt="">
+      <div id="call" role="status"></div>
+    </section>
+    <section class="tools" aria-label="お助けアイテム">
+      <button data-tool="hammer" aria-label="ハンマー 40コイン" title="好きな1マスを消す"><img src="./art/hammer.webp" alt=""><span>40</span></button>
+      <button data-tool="rocket" aria-label="十字ロケット 80コイン" title="縦と横をまとめて消す"><img src="./art/rocket.webp" alt=""><span>80</span></button>
+      <button data-tool="rainbow" aria-label="虹のキャンディ 120コイン" title="同じピースをすべて消す"><img src="./art/rainbow.webp" alt=""><span>120</span></button>
+    </section>
+  </div>
+  <div id="tip" role="status"></div>
+</main>
+<canvas id="fx" aria-hidden="true"></canvas>
+<dialog id="modal"></dialog>
+</body>
+</html>
